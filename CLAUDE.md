@@ -14,7 +14,7 @@ fzt-desktop is that own-window. By rendering into a surface we fully control (Ta
 
 ## Architecture
 
-```
+```text
 Tauri 2 shell (Rust, src-tauri/)
     |
     +-- WebView2 window (Windows-native, Edge-based)
